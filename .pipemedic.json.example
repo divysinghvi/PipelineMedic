@@ -1,0 +1,8 @@
+{
+  "jenkins_url": "https://jenkins.example.com",
+  "jenkins_user": "your-username",
+  "jenkins_api_token": "your-jenkins-api-token",
+  "repo_url": "https://github.com/owner/repo",
+  "github_token": "your-github-token",
+  "test_command": "pytest -q"
+}
